@@ -1,0 +1,1044 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Ananda Putri",
+      "email": "admin@gmail.com",
+      "password": "admin",
+      "avatar": "https://ui-avatars.com/api/?name=Ananda+Pratama&background=6366f1&color=fff",
+      "phone": "08123456789",
+      "language": "id"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "1",
+      "date": "2026-01-15 13:31:17",
+      "amount": 296606,
+      "status": "Gagal",
+      "type": "Incoming",
+      "category": "Transfer",
+      "sender": "External User",
+      "recipient": "My Account",
+      "recipientAccount": "9876543210",
+      "bank": "BCA",
+      "notes": "Transfer transaction #1"
+    },
+    {
+      "id": "2",
+      "date": "2026-01-15 13:31:17",
+      "amount": 613291,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Top Up",
+      "sender": "My Account",
+      "recipient": "Ani Wijaya",
+      "recipientAccount": "2345678901",
+      "bank": "Mandiri",
+      "notes": "Top Up transaction #2"
+    },
+    {
+      "id": "3",
+      "date": "2026-01-14 13:31:17",
+      "amount": 488251,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Pembayaran",
+      "sender": "My Account",
+      "recipient": "Candra Kirana",
+      "recipientAccount": "3456789012",
+      "bank": "BNI",
+      "notes": "Pembayaran transaction #3"
+    },
+    {
+      "id": "4",
+      "date": "2026-01-14 13:31:17",
+      "amount": 718657,
+      "status": "Berhasil",
+      "type": "Incoming",
+      "category": "Transfer",
+      "sender": "External User",
+      "recipient": "My Account",
+      "recipientAccount": "9876543210",
+      "bank": "BCA",
+      "notes": "Transfer transaction #4"
+    },
+    {
+      "id": "5",
+      "date": "2026-01-13 13:31:17",
+      "amount": 279107,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Top Up",
+      "sender": "My Account",
+      "recipient": "Eka Putri",
+      "recipientAccount": "5678901234",
+      "bank": "Permata",
+      "notes": "Top Up transaction #5"
+    },
+    {
+      "id": "6",
+      "date": "2026-01-13 13:31:17",
+      "amount": 681309,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Pembayaran",
+      "sender": "My Account",
+      "recipient": "Fajar Ramadhan",
+      "recipientAccount": "6789012345",
+      "bank": "CIMB Niaga",
+      "notes": "Pembayaran transaction #6"
+    },
+    {
+      "id": "7",
+      "date": "2026-01-12 13:31:17",
+      "amount": 257883,
+      "status": "Berhasil",
+      "type": "Incoming",
+      "category": "Transfer",
+      "sender": "External User",
+      "recipient": "My Account",
+      "recipientAccount": "9876543210",
+      "bank": "BCA",
+      "notes": "Transfer transaction #7"
+    },
+    {
+      "id": "8",
+      "date": "2026-01-12 13:31:17",
+      "amount": 1008578,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Top Up",
+      "sender": "My Account",
+      "recipient": "Hadi Kusuma",
+      "recipientAccount": "8901234567",
+      "bank": "Mandiri",
+      "notes": "Top Up transaction #8"
+    },
+    {
+      "id": "9",
+      "date": "2026-01-11 13:31:17",
+      "amount": 233156,
+      "status": "Pending",
+      "type": "Outgoing",
+      "category": "Pembayaran",
+      "sender": "My Account",
+      "recipient": "Indah Permata",
+      "recipientAccount": "9012345678",
+      "bank": "BNI",
+      "notes": "Pembayaran transaction #9"
+    },
+    {
+      "id": "10",
+      "date": "2026-01-11 13:31:17",
+      "amount": 608681,
+      "status": "Berhasil",
+      "type": "Incoming",
+      "category": "Transfer",
+      "sender": "External User",
+      "recipient": "My Account",
+      "recipientAccount": "9876543210",
+      "bank": "BCA",
+      "notes": "Transfer transaction #10"
+    },
+    {
+      "id": "11",
+      "date": "2026-01-10 13:31:17",
+      "amount": 730824,
+      "status": "Gagal",
+      "type": "Outgoing",
+      "category": "Top Up",
+      "sender": "My Account",
+      "recipient": "Kartika Sari",
+      "recipientAccount": "1122334455",
+      "bank": "Permata",
+      "notes": "Top Up transaction #11"
+    },
+    {
+      "id": "12",
+      "date": "2026-01-10 13:31:17",
+      "amount": 494740,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Pembayaran",
+      "sender": "My Account",
+      "recipient": "Lukman Hakim",
+      "recipientAccount": "2233445566",
+      "bank": "CIMB Niaga",
+      "notes": "Pembayaran transaction #12"
+    },
+    {
+      "id": "13",
+      "date": "2026-01-09 13:31:17",
+      "amount": 771379,
+      "status": "Berhasil",
+      "type": "Incoming",
+      "category": "Transfer",
+      "sender": "External User",
+      "recipient": "My Account",
+      "recipientAccount": "9876543210",
+      "bank": "BCA",
+      "notes": "Transfer transaction #13"
+    },
+    {
+      "id": "14",
+      "date": "2026-01-09 13:31:17",
+      "amount": 562890,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Top Up",
+      "sender": "My Account",
+      "recipient": "Nanda Pratama",
+      "recipientAccount": "4455667788",
+      "bank": "Mandiri",
+      "notes": "Top Up transaction #14"
+    },
+    {
+      "id": "15",
+      "date": "2026-01-08 13:31:17",
+      "amount": 386857,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Pembayaran",
+      "sender": "My Account",
+      "recipient": "Oki Wahyudi",
+      "recipientAccount": "5566778899",
+      "bank": "BNI",
+      "notes": "Pembayaran transaction #15"
+    },
+    {
+      "id": "16",
+      "date": "2026-01-08 13:31:17",
+      "amount": 730867,
+      "status": "Berhasil",
+      "type": "Incoming",
+      "category": "Transfer",
+      "sender": "External User",
+      "recipient": "My Account",
+      "recipientAccount": "9876543210",
+      "bank": "BCA",
+      "notes": "Transfer transaction #16"
+    },
+    {
+      "id": "17",
+      "date": "2026-01-07 13:31:17",
+      "amount": 398546,
+      "status": "Pending",
+      "type": "Outgoing",
+      "category": "Top Up",
+      "sender": "My Account",
+      "recipient": "Qori Ananda",
+      "recipientAccount": "7788990011",
+      "bank": "Permata",
+      "notes": "Top Up transaction #17"
+    },
+    {
+      "id": "18",
+      "date": "2026-01-07 13:31:17",
+      "amount": 451264,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Pembayaran",
+      "sender": "My Account",
+      "recipient": "Rizky Fauzi",
+      "recipientAccount": "8899001122",
+      "bank": "CIMB Niaga",
+      "notes": "Pembayaran transaction #18"
+    },
+    {
+      "id": "19",
+      "date": "2026-01-06 13:31:17",
+      "amount": 100696,
+      "status": "Berhasil",
+      "type": "Incoming",
+      "category": "Transfer",
+      "sender": "External User",
+      "recipient": "My Account",
+      "recipientAccount": "9876543210",
+      "bank": "BCA",
+      "notes": "Transfer transaction #19"
+    },
+    {
+      "id": "20",
+      "date": "2026-01-06 13:31:17",
+      "amount": 221604,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Top Up",
+      "sender": "My Account",
+      "recipient": "Tono Saputra",
+      "recipientAccount": "0011223344",
+      "bank": "Mandiri",
+      "notes": "Top Up transaction #20"
+    },
+    {
+      "id": "21",
+      "date": "2026-01-05 13:31:17",
+      "amount": 804272,
+      "status": "Gagal",
+      "type": "Outgoing",
+      "category": "Pembayaran",
+      "sender": "My Account",
+      "recipient": "Budi Santoso",
+      "recipientAccount": "1234567890",
+      "bank": "BCA",
+      "notes": "Pembayaran transaction #21"
+    },
+    {
+      "id": "22",
+      "date": "2026-01-05 13:31:17",
+      "amount": 848196,
+      "status": "Berhasil",
+      "type": "Incoming",
+      "category": "Transfer",
+      "sender": "External User",
+      "recipient": "My Account",
+      "recipientAccount": "9876543210",
+      "bank": "BCA",
+      "notes": "Transfer transaction #22"
+    },
+    {
+      "id": "23",
+      "date": "2026-01-04 13:31:17",
+      "amount": 701045,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Top Up",
+      "sender": "My Account",
+      "recipient": "Candra Kirana",
+      "recipientAccount": "3456789012",
+      "bank": "BNI",
+      "notes": "Top Up transaction #23"
+    },
+    {
+      "id": "24",
+      "date": "2026-01-04 13:31:17",
+      "amount": 505394,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Pembayaran",
+      "sender": "My Account",
+      "recipient": "Dedi Setiadi",
+      "recipientAccount": "4567890123",
+      "bank": "BRI",
+      "notes": "Pembayaran transaction #24"
+    },
+    {
+      "id": "25",
+      "date": "2026-01-03 13:31:17",
+      "amount": 622622,
+      "status": "Pending",
+      "type": "Incoming",
+      "category": "Transfer",
+      "sender": "External User",
+      "recipient": "My Account",
+      "recipientAccount": "9876543210",
+      "bank": "BCA",
+      "notes": "Transfer transaction #25"
+    },
+    {
+      "id": "26",
+      "date": "2026-01-03 13:31:17",
+      "amount": 504196,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Top Up",
+      "sender": "My Account",
+      "recipient": "Fajar Ramadhan",
+      "recipientAccount": "6789012345",
+      "bank": "CIMB Niaga",
+      "notes": "Top Up transaction #26"
+    },
+    {
+      "id": "27",
+      "date": "2026-01-02 13:31:17",
+      "amount": 108560,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Pembayaran",
+      "sender": "My Account",
+      "recipient": "Gita Lestari",
+      "recipientAccount": "7890123456",
+      "bank": "BCA",
+      "notes": "Pembayaran transaction #27"
+    },
+    {
+      "id": "28",
+      "date": "2026-01-02 13:31:17",
+      "amount": 164117,
+      "status": "Berhasil",
+      "type": "Incoming",
+      "category": "Transfer",
+      "sender": "External User",
+      "recipient": "My Account",
+      "recipientAccount": "9876543210",
+      "bank": "BCA",
+      "notes": "Transfer transaction #28"
+    },
+    {
+      "id": "29",
+      "date": "2026-01-01 13:31:17",
+      "amount": 498980,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Top Up",
+      "sender": "My Account",
+      "recipient": "Indah Permata",
+      "recipientAccount": "9012345678",
+      "bank": "BNI",
+      "notes": "Top Up transaction #29"
+    },
+    {
+      "id": "30",
+      "date": "2026-01-01 13:31:17",
+      "amount": 463229,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Pembayaran",
+      "sender": "My Account",
+      "recipient": "Joko Susilo",
+      "recipientAccount": "0123456789",
+      "bank": "BRI",
+      "notes": "Pembayaran transaction #30"
+    },
+    {
+      "id": "31",
+      "date": "2025-12-31 13:31:17",
+      "amount": 389263,
+      "status": "Gagal",
+      "type": "Incoming",
+      "category": "Transfer",
+      "sender": "External User",
+      "recipient": "My Account",
+      "recipientAccount": "9876543210",
+      "bank": "BCA",
+      "notes": "Transfer transaction #31"
+    },
+    {
+      "id": "32",
+      "date": "2025-12-31 13:31:17",
+      "amount": 919581,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Top Up",
+      "sender": "My Account",
+      "recipient": "Lukman Hakim",
+      "recipientAccount": "2233445566",
+      "bank": "CIMB Niaga",
+      "notes": "Top Up transaction #32"
+    },
+    {
+      "id": "33",
+      "date": "2025-12-30 13:31:17",
+      "amount": 337866,
+      "status": "Pending",
+      "type": "Outgoing",
+      "category": "Pembayaran",
+      "sender": "My Account",
+      "recipient": "Maya Amelia",
+      "recipientAccount": "3344556677",
+      "bank": "BCA",
+      "notes": "Pembayaran transaction #33"
+    },
+    {
+      "id": "34",
+      "date": "2025-12-30 13:31:17",
+      "amount": 415068,
+      "status": "Berhasil",
+      "type": "Incoming",
+      "category": "Transfer",
+      "sender": "External User",
+      "recipient": "My Account",
+      "recipientAccount": "9876543210",
+      "bank": "BCA",
+      "notes": "Transfer transaction #34"
+    },
+    {
+      "id": "35",
+      "date": "2025-12-29 13:31:17",
+      "amount": 893590,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Top Up",
+      "sender": "My Account",
+      "recipient": "Oki Wahyudi",
+      "recipientAccount": "5566778899",
+      "bank": "BNI",
+      "notes": "Top Up transaction #35"
+    },
+    {
+      "id": "36",
+      "date": "2025-12-29 13:31:17",
+      "amount": 222493,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Pembayaran",
+      "sender": "My Account",
+      "recipient": "Putri Rahayu",
+      "recipientAccount": "6677889900",
+      "bank": "BRI",
+      "notes": "Pembayaran transaction #36"
+    },
+    {
+      "id": "37",
+      "date": "2025-12-28 13:31:17",
+      "amount": 1001726,
+      "status": "Berhasil",
+      "type": "Incoming",
+      "category": "Transfer",
+      "sender": "External User",
+      "recipient": "My Account",
+      "recipientAccount": "9876543210",
+      "bank": "BCA",
+      "notes": "Transfer transaction #37"
+    },
+    {
+      "id": "38",
+      "date": "2025-12-28 13:31:17",
+      "amount": 191609,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Top Up",
+      "sender": "My Account",
+      "recipient": "Rizky Fauzi",
+      "recipientAccount": "8899001122",
+      "bank": "CIMB Niaga",
+      "notes": "Top Up transaction #38"
+    },
+    {
+      "id": "39",
+      "date": "2025-12-27 13:31:17",
+      "amount": 611893,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Pembayaran",
+      "sender": "My Account",
+      "recipient": "Sari Dewi",
+      "recipientAccount": "9900112233",
+      "bank": "BCA",
+      "notes": "Pembayaran transaction #39"
+    },
+    {
+      "id": "40",
+      "date": "2025-12-27 13:31:17",
+      "amount": 960134,
+      "status": "Berhasil",
+      "type": "Incoming",
+      "category": "Transfer",
+      "sender": "External User",
+      "recipient": "My Account",
+      "recipientAccount": "9876543210",
+      "bank": "BCA",
+      "notes": "Transfer transaction #40"
+    },
+    {
+      "id": "41",
+      "date": "2025-12-26 13:31:17",
+      "amount": 724975,
+      "status": "Gagal",
+      "type": "Outgoing",
+      "category": "Top Up",
+      "sender": "My Account",
+      "recipient": "Budi Santoso",
+      "recipientAccount": "1234567890",
+      "bank": "BCA",
+      "notes": "Top Up transaction #41"
+    },
+    {
+      "id": "42",
+      "date": "2025-12-26 13:31:17",
+      "amount": 295229,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Pembayaran",
+      "sender": "My Account",
+      "recipient": "Ani Wijaya",
+      "recipientAccount": "2345678901",
+      "bank": "Mandiri",
+      "notes": "Pembayaran transaction #42"
+    },
+    {
+      "id": "43",
+      "date": "2025-12-25 13:31:17",
+      "amount": 639169,
+      "status": "Berhasil",
+      "type": "Incoming",
+      "category": "Transfer",
+      "sender": "External User",
+      "recipient": "My Account",
+      "recipientAccount": "9876543210",
+      "bank": "BCA",
+      "notes": "Transfer transaction #43"
+    },
+    {
+      "id": "44",
+      "date": "2025-12-25 13:31:17",
+      "amount": 464811,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Top Up",
+      "sender": "My Account",
+      "recipient": "Dedi Setiadi",
+      "recipientAccount": "4567890123",
+      "bank": "BRI",
+      "notes": "Top Up transaction #44"
+    },
+    {
+      "id": "45",
+      "date": "2025-12-24 13:31:17",
+      "amount": 563109,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Pembayaran",
+      "sender": "My Account",
+      "recipient": "Eka Putri",
+      "recipientAccount": "5678901234",
+      "bank": "Permata",
+      "notes": "Pembayaran transaction #45"
+    },
+    {
+      "id": "46",
+      "date": "2025-12-24 13:31:17",
+      "amount": 268121,
+      "status": "Berhasil",
+      "type": "Incoming",
+      "category": "Transfer",
+      "sender": "External User",
+      "recipient": "My Account",
+      "recipientAccount": "9876543210",
+      "bank": "BCA",
+      "notes": "Transfer transaction #46"
+    },
+    {
+      "id": "47",
+      "date": "2025-12-23 13:31:17",
+      "amount": 588363,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Top Up",
+      "sender": "My Account",
+      "recipient": "Gita Lestari",
+      "recipientAccount": "7890123456",
+      "bank": "BCA",
+      "notes": "Top Up transaction #47"
+    },
+    {
+      "id": "48",
+      "date": "2025-12-23 13:31:17",
+      "amount": 440844,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Pembayaran",
+      "sender": "My Account",
+      "recipient": "Hadi Kusuma",
+      "recipientAccount": "8901234567",
+      "bank": "Mandiri",
+      "notes": "Pembayaran transaction #48"
+    },
+    {
+      "id": "49",
+      "date": "2025-12-22 13:31:17",
+      "amount": 177214,
+      "status": "Pending",
+      "type": "Incoming",
+      "category": "Transfer",
+      "sender": "External User",
+      "recipient": "My Account",
+      "recipientAccount": "9876543210",
+      "bank": "BCA",
+      "notes": "Transfer transaction #49"
+    },
+    {
+      "id": "50",
+      "date": "2025-12-22 13:31:17",
+      "amount": 538357,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Top Up",
+      "sender": "My Account",
+      "recipient": "Joko Susilo",
+      "recipientAccount": "0123456789",
+      "bank": "BRI",
+      "notes": "Top Up transaction #50"
+    },
+    {
+      "id": "51",
+      "date": "2025-12-21 13:31:17",
+      "amount": 597636,
+      "status": "Gagal",
+      "type": "Outgoing",
+      "category": "Pembayaran",
+      "sender": "My Account",
+      "recipient": "Kartika Sari",
+      "recipientAccount": "1122334455",
+      "bank": "Permata",
+      "notes": "Pembayaran transaction #51"
+    },
+    {
+      "id": "52",
+      "date": "2025-12-21 13:31:17",
+      "amount": 178803,
+      "status": "Berhasil",
+      "type": "Incoming",
+      "category": "Transfer",
+      "sender": "External User",
+      "recipient": "My Account",
+      "recipientAccount": "9876543210",
+      "bank": "BCA",
+      "notes": "Transfer transaction #52"
+    },
+    {
+      "id": "53",
+      "date": "2025-12-20 13:31:17",
+      "amount": 340457,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Top Up",
+      "sender": "My Account",
+      "recipient": "Maya Amelia",
+      "recipientAccount": "3344556677",
+      "bank": "BCA",
+      "notes": "Top Up transaction #53"
+    },
+    {
+      "id": "54",
+      "date": "2025-12-20 13:31:17",
+      "amount": 778011,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Pembayaran",
+      "sender": "My Account",
+      "recipient": "Nanda Pratama",
+      "recipientAccount": "4455667788",
+      "bank": "Mandiri",
+      "notes": "Pembayaran transaction #54"
+    },
+    {
+      "id": "55",
+      "date": "2025-12-19 13:31:17",
+      "amount": 424523,
+      "status": "Berhasil",
+      "type": "Incoming",
+      "category": "Transfer",
+      "sender": "External User",
+      "recipient": "My Account",
+      "recipientAccount": "9876543210",
+      "bank": "BCA",
+      "notes": "Transfer transaction #55"
+    },
+    {
+      "id": "1768459958743",
+      "date": "2026-01-15 13:52:38",
+      "amount": 10000,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Transfer",
+      "sender": "My Account",
+      "recipient": "Ananda Putri",
+      "recipientAccount": "12345655",
+      "bank": "SeaBank",
+      "notes": "Bayar Kas"
+    },
+    {
+      "id": "1768461560227",
+      "date": "2026-01-15 14:19:20",
+      "amount": 10000,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Transfer",
+      "sender": "My Account",
+      "recipient": "Ilham Adi",
+      "recipientAccount": "0000000000",
+      "bank": "SeaBank",
+      "notes": "Transfer via App"
+    },
+    {
+      "id": "1768462044728",
+      "date": "2026-01-15 14:27:24",
+      "amount": 100000,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Transfer",
+      "sender": "My Account",
+      "recipient": "Fajar Ramadhan",
+      "recipientAccount": "6789012345",
+      "bank": "CIMB Niaga",
+      "notes": "Transfer via App"
+    },
+    {
+      "id": "1768463579277",
+      "date": "2026-01-15 14:52:59",
+      "amount": 10000,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Transfer",
+      "sender": "My Account",
+      "recipient": "Ananda Putri",
+      "recipientAccount": "12345655",
+      "bank": "SeaBank",
+      "notes": "Transfer via App"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "1",
+      "name": "Budi Santoso",
+      "accountNumber": "1234567891",
+      "bankName": "BCA",
+      "createdAt": "2024-01-01"
+    },
+    {
+      "id": "2",
+      "name": "Ani Wijaya",
+      "accountNumber": "2345678901",
+      "bankName": "Mandiri",
+      "createdAt": "2024-01-05"
+    },
+    {
+      "id": "3",
+      "name": "Candra Kirana",
+      "accountNumber": "3456789012",
+      "bankName": "BNI",
+      "createdAt": "2024-01-10"
+    },
+    {
+      "id": "4",
+      "name": "Dedi Setiadi",
+      "accountNumber": "4567890123",
+      "bankName": "BRI",
+      "createdAt": "2024-01-15"
+    },
+    {
+      "id": "5",
+      "name": "Eka Putri",
+      "accountNumber": "5678901234",
+      "bankName": "Permata",
+      "createdAt": "2024-01-20"
+    },
+    {
+      "id": "6",
+      "name": "Fajar Ramadhan",
+      "accountNumber": "6789012345",
+      "bankName": "CIMB Niaga",
+      "createdAt": "2024-02-01"
+    },
+    {
+      "id": "7",
+      "name": "Gita Lestari",
+      "accountNumber": "7890123456",
+      "bankName": "BCA",
+      "createdAt": "2024-02-05"
+    },
+    {
+      "id": "8",
+      "name": "Hadi Kusuma",
+      "accountNumber": "8901234567",
+      "bankName": "Mandiri",
+      "createdAt": "2024-02-10"
+    },
+    {
+      "id": "9",
+      "name": "Indah Permata",
+      "accountNumber": "9012345678",
+      "bankName": "BNI",
+      "createdAt": "2024-02-15"
+    },
+    {
+      "id": "10",
+      "name": "Joko Susilo",
+      "accountNumber": "0123456789",
+      "bankName": "BRI",
+      "createdAt": "2024-02-20"
+    },
+    {
+      "id": "11",
+      "name": "Kartika Sari",
+      "accountNumber": "1122334455",
+      "bankName": "Permata",
+      "createdAt": "2024-03-01"
+    },
+    {
+      "id": "12",
+      "name": "Lukman Hakim",
+      "accountNumber": "2233445566",
+      "bankName": "CIMB Niaga",
+      "createdAt": "2024-03-05"
+    },
+    {
+      "id": "13",
+      "name": "Maya Amelia",
+      "accountNumber": "3344556677",
+      "bankName": "BCA",
+      "createdAt": "2024-03-10"
+    },
+    {
+      "id": "14",
+      "name": "Nanda Pratama",
+      "accountNumber": "4455667788",
+      "bankName": "Mandiri",
+      "createdAt": "2024-03-15"
+    },
+    {
+      "id": "15",
+      "name": "Oki Wahyudi",
+      "accountNumber": "5566778899",
+      "bankName": "BNI",
+      "createdAt": "2024-03-20"
+    },
+    {
+      "id": "16",
+      "name": "Putri Rahayu",
+      "accountNumber": "6677889900",
+      "bankName": "BRI",
+      "createdAt": "2024-03-25"
+    },
+    {
+      "id": "17",
+      "name": "Qori Ananda",
+      "accountNumber": "7788990011",
+      "bankName": "Permata",
+      "createdAt": "2024-04-01"
+    },
+    {
+      "id": "18",
+      "name": "Rizky Fauzi",
+      "accountNumber": "8899001122",
+      "bankName": "CIMB Niaga",
+      "createdAt": "2024-04-05"
+    },
+    {
+      "id": "19",
+      "name": "Sari Dewi",
+      "accountNumber": "9900112233",
+      "bankName": "BCA",
+      "createdAt": "2024-04-10"
+    },
+    {
+      "id": "20",
+      "name": "Tono Saputra",
+      "accountNumber": "0011223344",
+      "bankName": "Mandiri",
+      "createdAt": "2024-04-15"
+    },
+    {
+      "id": "1768459357358",
+      "name": "Ananda Putri",
+      "accountNumber": "12345655",
+      "bankName": "SeaBank",
+      "createdAt": "2026-01-15"
+    },
+    {
+      "id": "1768461503101",
+      "name": "Ilham Adi",
+      "accountNumber": "898989890",
+      "bankName": "SeaBank",
+      "createdAt": "2026-01-15"
+    }
+  ],
+  "templates": [
+    {
+      "id": "1",
+      "name": "Bayar Kost",
+      "recipientName": "Budi Santoso",
+      "recipientAccount": "1234567890",
+      "bankName": "BCA",
+      "amount": 1500000
+    },
+    {
+      "id": "2",
+      "name": "Kirim Ortu",
+      "recipientName": "Ani Wijaya",
+      "recipientAccount": "2345678901",
+      "bankName": "Mandiri",
+      "amount": 2000000
+    },
+    {
+      "id": "3",
+      "name": "Topup E-wallet",
+      "recipientName": "My ShopeePay",
+      "recipientAccount": "08123456789",
+      "bankName": "SeaBank",
+      "amount": 500000
+    },
+    {
+      "id": "1768459959882",
+      "name": "Bayar Kas",
+      "recipientName": "Ananda Putri",
+      "recipientAccount": "12345655",
+      "bankName": "SeaBank",
+      "amount": 10000
+    }
+  ],
+  "stats": {
+    "totalBalance": 25450000,
+    "incomingTotal": 5400000,
+    "outgoingTotal": 3200000,
+    "topRecipients": [
+      {
+        "name": "Budi Santoso",
+        "count": 15
+      },
+      {
+        "name": "Ani Wijaya",
+        "count": 12
+      },
+      {
+        "name": "PLN Postpaid",
+        "count": 10
+      },
+      {
+        "name": "Gopay Topup",
+        "count": 8
+      },
+      {
+        "name": "Indomaret",
+        "count": 7
+      }
+    ],
+    "monthlyComparison": [
+      {
+        "subject": "Food",
+        "A": 120,
+        "B": 110,
+        "fullMark": 150
+      },
+      {
+        "subject": "Transport",
+        "A": 98,
+        "B": 130,
+        "fullMark": 150
+      },
+      {
+        "subject": "Utilities",
+        "A": 86,
+        "B": 130,
+        "fullMark": 150
+      },
+      {
+        "subject": "Entertainment",
+        "A": 99,
+        "B": 100,
+        "fullMark": 150
+      },
+      {
+        "subject": "Savings",
+        "A": 85,
+        "B": 90,
+        "fullMark": 150
+      },
+      {
+        "subject": "Others",
+        "A": 65,
+        "B": 85,
+        "fullMark": 150
+      }
+    ],
+    "preferences": {
+      "darkMode": false,
+      "notifications": true,
+      "twoFactor": false,
+      "language": "id",
+      "currency": "IDR"
+    }
+  }
+}
