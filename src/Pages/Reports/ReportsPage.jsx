@@ -5,7 +5,8 @@ import {
     Tooltip, ResponsiveContainer, Cell, Legend, AreaChart, Area
 } from 'recharts';
 import {
-    Download, FileText, CheckCircle2, Clock, XCircle, TrendingUp
+    Download, FileText, CheckCircle2, Clock, XCircle, TrendingUp,
+    ChevronLeft, ChevronRight
 } from 'lucide-react';
 import { useTransactions } from '../../Hooks/useTransactions';
 import { useSavedAccounts } from '../../Hooks/useAccounts';
@@ -29,6 +30,8 @@ const ReportsPage = () => {
         recipientAccount: '',
         dateRange: { from: '', to: '' }
     });
+    const [currentPage, setCurrentPage] = useState(1);
+    const itemsPerPage = 8;
 
     const { data: savedAccounts } = useSavedAccounts();
     const { data: transactions, isLoading } = useTransactions(filters);
@@ -79,6 +82,19 @@ const ReportsPage = () => {
 
     const formatCurrency = (val) => new Intl.NumberFormat('id-ID', { style: 'currency', currency: 'IDR', maximumFractionDigits: 0 }).format(val);
 
+    // Pagination Logic
+    const totalTransactions = transactions?.length || 0;
+    const totalPages = Math.ceil(totalTransactions / itemsPerPage);
+    const paginatedTransactions = transactions?.slice(
+        (currentPage - 1) * itemsPerPage,
+        currentPage * itemsPerPage
+    ) || [];
+
+    const handleFilterChange = (newFilters) => {
+        setFilters(newFilters);
+        setCurrentPage(1); // Reset to first page on filter change
+    };
+
     const getStatusIcon = (status) => {
         switch (status) {
             case 'Berhasil': return <CheckCircle2 size={14} className="mr-1" />;
@@ -114,7 +130,7 @@ const ReportsPage = () => {
                         <select
                             className="w-full rounded-xl border border-gray-100 bg-gray-50/50 px-3 py-2 text-xs outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100 dark:bg-slate-800 dark:border-slate-700 dark:text-gray-200"
                             value={filters.recipientAccount}
-                            onChange={(e) => setFilters(prev => ({ ...prev, recipientAccount: e.target.value }))}
+                            onChange={(e) => handleFilterChange({ ...filters, recipientAccount: e.target.value })}
                         >
                             <option value="">Semua Akun</option>
                             {savedAccounts?.map(acc => <option key={acc.id} value={acc.accountNumber}>{acc.name}</option>)}
@@ -125,7 +141,7 @@ const ReportsPage = () => {
                         <select
                             className="w-full rounded-xl border border-gray-100 bg-gray-50/50 px-3 py-2 text-xs outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100 dark:bg-slate-800 dark:border-slate-700 dark:text-gray-200"
                             value={filters.status}
-                            onChange={(e) => setFilters(prev => ({ ...prev, status: e.target.value }))}
+                            onChange={(e) => handleFilterChange({ ...filters, status: e.target.value })}
                         >
                             <option value="">Semua</option>
                             <option value="Berhasil">Berhasil</option>
@@ -133,12 +149,12 @@ const ReportsPage = () => {
                             <option value="Gagal">Gagal</option>
                         </select>
                     </div>
-                    <Input label="Min" type="number" placeholder="0" value={filters.minAmount} onChange={(e) => setFilters(prev => ({ ...prev, minAmount: e.target.value }))} className="py-2 text-xs" />
-                    <Input label="Max" type="number" placeholder="∞" value={filters.maxAmount} onChange={(e) => setFilters(prev => ({ ...prev, maxAmount: e.target.value }))} className="py-2 text-xs" />
-                    <Input label="Dari" type="date" value={filters.dateRange.from} onChange={(e) => setFilters(prev => ({ ...prev, dateRange: { ...prev.dateRange, from: e.target.value } }))} className="py-1 text-xs" />
-                    <Input label="Sampai" type="date" value={filters.dateRange.to} onChange={(e) => setFilters(prev => ({ ...prev, dateRange: { ...prev.dateRange, to: e.target.value } }))} className="py-1 text-xs" />
+                    <Input label="Min" type="number" placeholder="0" value={filters.minAmount} onChange={(e) => handleFilterChange({ ...filters, minAmount: e.target.value })} className="py-2 text-xs" />
+                    <Input label="Max" type="number" placeholder="∞" value={filters.maxAmount} onChange={(e) => handleFilterChange({ ...filters, maxAmount: e.target.value })} className="py-2 text-xs" />
+                    <Input label="Dari" type="date" value={filters.dateRange.from} onChange={(e) => handleFilterChange({ ...filters, dateRange: { ...filters.dateRange, from: e.target.value } })} className="py-1 text-xs" />
+                    <Input label="Sampai" type="date" value={filters.dateRange.to} onChange={(e) => handleFilterChange({ ...filters, dateRange: { ...filters.dateRange, to: e.target.value } })} className="py-1 text-xs" />
                     <div className="flex items-end">
-                        <Button variant="secondary" className="w-full h-[38px] text-xs" onClick={() => setFilters({ status: '', minAmount: '', maxAmount: '', recipientAccount: '', dateRange: { from: '', to: '' } })}>Reset</Button>
+                        <Button variant="secondary" className="w-full h-[38px] text-xs" onClick={() => handleFilterChange({ status: '', minAmount: '', maxAmount: '', recipientAccount: '', dateRange: { from: '', to: '' } })}>Reset</Button>
                     </div>
                 </div>
             </Card>
@@ -199,45 +215,75 @@ const ReportsPage = () => {
                 </ChartContainer>
             </div>
 
-            <DataTable data={transactions} isLoading={isLoading}>
-                <DataTable.Header>
-                    <DataTable.HeaderCell>Tanggal</DataTable.HeaderCell>
-                    <DataTable.HeaderCell>Penerima</DataTable.HeaderCell>
-                    <DataTable.HeaderCell>Kategori</DataTable.HeaderCell>
-                    <DataTable.HeaderCell>Nominal</DataTable.HeaderCell>
-                    <DataTable.HeaderCell>Status</DataTable.HeaderCell>
-                </DataTable.Header>
-                <DataTable.Body
-                    renderRow={(t) => (
-                        <DataTable.Row key={t.id}>
-                            <DataTable.Cell className="text-gray-600 dark:text-gray-400">{t.date.split(' ')[0]}</DataTable.Cell>
-                            <DataTable.Cell>
-                                <div className="flex items-center gap-3">
-                                    <div className="h-8 w-8 rounded-full bg-indigo-50 flex items-center justify-center text-indigo-600 font-bold text-xs dark:bg-indigo-900/30">
-                                        {t.recipient.charAt(0)}
+            <div className="space-y-4">
+                <DataTable data={paginatedTransactions} isLoading={isLoading}>
+                    <DataTable.Header>
+                        <DataTable.HeaderCell>Tanggal</DataTable.HeaderCell>
+                        <DataTable.HeaderCell>Penerima</DataTable.HeaderCell>
+                        <DataTable.HeaderCell>Kategori</DataTable.HeaderCell>
+                        <DataTable.HeaderCell>Nominal</DataTable.HeaderCell>
+                        <DataTable.HeaderCell>Status</DataTable.HeaderCell>
+                    </DataTable.Header>
+                    <DataTable.Body
+                        renderRow={(t) => (
+                            <DataTable.Row key={t.id}>
+                                <DataTable.Cell className="text-gray-600 dark:text-gray-400">{t.date.split(' ')[0]}</DataTable.Cell>
+                                <DataTable.Cell>
+                                    <div className="flex items-center gap-3">
+                                        <div className="h-8 w-8 rounded-full bg-indigo-50 flex items-center justify-center text-indigo-600 font-bold text-xs dark:bg-indigo-900/30">
+                                            {t.recipient.charAt(0)}
+                                        </div>
+                                        <div>
+                                            <p className="text-sm font-medium text-gray-900 dark:text-white">{t.recipient}</p>
+                                            <p className="text-[10px] text-gray-500">{t.recipientAccount}</p>
+                                        </div>
                                     </div>
-                                    <div>
-                                        <p className="text-sm font-medium text-gray-900 dark:text-white">{t.recipient}</p>
-                                        <p className="text-[10px] text-gray-500">{t.recipientAccount}</p>
+                                </DataTable.Cell>
+                                <DataTable.Cell><Badge variant="gray">{t.category}</Badge></DataTable.Cell>
+                                <DataTable.Cell>
+                                    <div className={cn("text-sm font-bold", t.type === 'Incoming' ? 'text-emerald-500' : 'text-gray-900 dark:text-white')}>
+                                        {t.type === 'Incoming' ? '+' : '-'}{formatCurrency(t.amount)}
                                     </div>
-                                </div>
-                            </DataTable.Cell>
-                            <DataTable.Cell><Badge variant="gray">{t.category}</Badge></DataTable.Cell>
-                            <DataTable.Cell>
-                                <div className={cn("text-sm font-bold", t.type === 'Incoming' ? 'text-emerald-500' : 'text-gray-900 dark:text-white')}>
-                                    {t.type === 'Incoming' ? '+' : '-'}{formatCurrency(t.amount)}
-                                </div>
-                            </DataTable.Cell>
-                            <DataTable.Cell>
-                                <Badge variant={getStatusVariant(t.status)} className="flex w-fit items-center">
-                                    {getStatusIcon(t.status)}
-                                    {t.status}
-                                </Badge>
-                            </DataTable.Cell>
-                        </DataTable.Row>
-                    )}
-                />
-            </DataTable>
+                                </DataTable.Cell>
+                                <DataTable.Cell>
+                                    <Badge variant={getStatusVariant(t.status)} className="flex w-fit items-center">
+                                        {getStatusIcon(t.status)}
+                                        {t.status}
+                                    </Badge>
+                                </DataTable.Cell>
+                            </DataTable.Row>
+                        )}
+                    />
+                </DataTable>
+
+                {/* Table Pagination */}
+                {totalPages > 1 && (
+                    <div className="flex items-center justify-between border-t border-gray-100 pt-6 dark:border-slate-800">
+                        <p className="text-xs text-gray-500">
+                            Menampilkan <span className="font-bold text-gray-900 dark:text-gray-100">{(currentPage - 1) * itemsPerPage + 1}</span> - <span className="font-bold text-gray-900 dark:text-gray-100">{Math.min(currentPage * itemsPerPage, totalTransactions)}</span> dari <span className="font-bold text-gray-900 dark:text-gray-100">{totalTransactions}</span> transaksi
+                        </p>
+                        <div className="flex gap-2">
+                            <button
+                                disabled={currentPage === 1}
+                                onClick={() => setCurrentPage(p => p - 1)}
+                                className="flex h-9 w-9 items-center justify-center rounded-xl border border-gray-200 bg-white text-gray-500 transition-all hover:bg-gray-50 disabled:opacity-30 dark:border-slate-800 dark:bg-slate-900"
+                            >
+                                <ChevronLeft size={18} />
+                            </button>
+                            <div className="flex items-center px-4 text-xs font-bold text-gray-500">
+                                Halaman {currentPage} dari {totalPages}
+                            </div>
+                            <button
+                                disabled={currentPage === totalPages}
+                                onClick={() => setCurrentPage(p => p + 1)}
+                                className="flex h-9 w-9 items-center justify-center rounded-xl border border-gray-200 bg-white text-gray-500 transition-all hover:bg-gray-50 disabled:opacity-30 dark:border-slate-800 dark:bg-slate-900"
+                            >
+                                <ChevronRight size={18} />
+                            </button>
+                        </div>
+                    </div>
+                )}
+            </div>
         </div>
     );
 };

@@ -53,17 +53,43 @@ const AccountsPage = () => {
     });
 
     const onSubmit = async (data) => {
+        // Validation: Unique Account Number (Check against existing data)
+        const isDuplicate = accounts?.some(a =>
+            a.accountNumber === data.accountNumber && (!editingAccount || a.id !== editingAccount.id)
+        );
+
+        if (isDuplicate) {
+            return Swal.fire({
+                title: 'Data Duplikat',
+                text: 'Nomor rekening ini sudah ada dalam daftar favorit Anda.',
+                icon: 'error',
+                confirmButtonColor: '#ef4444'
+            });
+        }
+
         try {
             if (editingAccount) {
                 await updateMutation.mutateAsync({ ...editingAccount, ...data });
-                Swal.fire('Updated!', 'Detail rekening berhasil diperbarui.', 'success');
+                Swal.fire({
+                    title: 'Berhasil!',
+                    text: 'Detail rekening berhasil diperbarui.',
+                    icon: 'success',
+                    timer: 2000,
+                    showConfirmButton: false
+                });
             } else {
                 await addMutation.mutateAsync(data);
-                Swal.fire('Added!', 'Rekening favorit berhasil ditambahkan.', 'success');
+                Swal.fire({
+                    title: 'Berhasil!',
+                    text: 'Rekening favorit baru telah ditambahkan.',
+                    icon: 'success',
+                    timer: 2000,
+                    showConfirmButton: false
+                });
             }
             handleCloseModal();
         } catch (error) {
-            Swal.fire('Error', 'Gagal menyimpan data.', 'error');
+            Swal.fire('Error', 'Gagal memproses permintaan Anda.', 'error');
         }
     };
 
@@ -166,6 +192,7 @@ const AccountsPage = () => {
                         >
                             <option value="name">Sort by Name</option>
                             <option value="bankName">Sort by Bank</option>
+                            <option value="createdAt">Sort by Date</option>
                         </select>
                         <button
                             onClick={() => setSortOrder(prev => prev === 'asc' ? 'desc' : 'asc')}

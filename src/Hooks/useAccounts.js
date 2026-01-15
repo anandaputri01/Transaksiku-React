@@ -45,7 +45,21 @@ export const useAddAccount = () => {
             };
             return await accountService.create(accountToCreate);
         },
-        onSuccess: () => {
+        onMutate: async (newAccount) => {
+            await queryClient.cancelQueries({ queryKey: ['savedAccounts'] });
+            const previousAccounts = queryClient.getQueryData(['savedAccounts']);
+            const optimisticAccount = {
+                ...newAccount,
+                id: 'temp-' + Date.now(),
+                createdAt: new Date().toISOString().split('T')[0]
+            };
+            queryClient.setQueryData(['savedAccounts'], (old) => [...(old || []), optimisticAccount]);
+            return { previousAccounts };
+        },
+        onError: (err, newAccount, context) => {
+            queryClient.setQueryData(['savedAccounts'], context.previousAccounts);
+        },
+        onSettled: () => {
             queryClient.invalidateQueries({ queryKey: ['savedAccounts'] });
         }
     });
@@ -57,7 +71,18 @@ export const useUpdateAccount = () => {
         mutationFn: async (updatedAccount) => {
             return await accountService.update(updatedAccount.id, updatedAccount);
         },
-        onSuccess: () => {
+        onMutate: async (updatedAccount) => {
+            await queryClient.cancelQueries({ queryKey: ['savedAccounts'] });
+            const previousAccounts = queryClient.getQueryData(['savedAccounts']);
+            queryClient.setQueryData(['savedAccounts'], (old) =>
+                old.map(a => a.id === updatedAccount.id ? { ...a, ...updatedAccount } : a)
+            );
+            return { previousAccounts };
+        },
+        onError: (err, updatedAccount, context) => {
+            queryClient.setQueryData(['savedAccounts'], context.previousAccounts);
+        },
+        onSettled: () => {
             queryClient.invalidateQueries({ queryKey: ['savedAccounts'] });
         }
     });
@@ -69,11 +94,20 @@ export const useDeleteAccount = () => {
         mutationFn: async (id) => {
             return await accountService.delete(id);
         },
-        onSuccess: () => {
-            queryClient.invalidateQueries({ queryKey: ['savedAccounts'] });
+        onMutate: async (id) => {
+            await queryClient.cancelQueries({ queryKey: ['savedAccounts'] });
+            const previousAccounts = queryClient.getQueryData(['savedAccounts']);
+            queryClient.setQueryData(['savedAccounts'], (old) =>
+                old.filter(a => a.id !== id)
+            );
+            return { previousAccounts };
         },
-        onError: () => {
+        onError: (err, id, context) => {
+            queryClient.setQueryData(['savedAccounts'], context.previousAccounts);
             Swal.fire('Error', 'Gagal menghapus akun. Silakan coba lagi.', 'error');
+        },
+        onSettled: () => {
+            queryClient.invalidateQueries({ queryKey: ['savedAccounts'] });
         }
     });
 };

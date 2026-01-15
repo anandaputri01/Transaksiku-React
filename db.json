@@ -777,6 +777,19 @@
       "recipientAccount": "12345655",
       "bank": "SeaBank",
       "notes": "Transfer via App"
+    },
+    {
+      "id": "1768470317565",
+      "date": "2026-01-15 16:45:17",
+      "amount": 10000,
+      "status": "Berhasil",
+      "type": "Outgoing",
+      "category": "Transfer",
+      "sender": "My Account",
+      "recipient": "Maya Amelia",
+      "recipientAccount": "3344556677",
+      "bank": "BCA",
+      "notes": "Transfer via App"
     }
   ],
   "accounts": [
